@@ -1,0 +1,5 @@
+#!/bin/sh
+case "$1" in
+  --version) exec /usr/bin/pahole --version ;;
+  *) exec /usr/bin/pahole --skip_encoding_btf_enum64 --skip_encoding_btf_decl_tag --skip_encoding_btf_type_tag "$@" ;;
+esac
