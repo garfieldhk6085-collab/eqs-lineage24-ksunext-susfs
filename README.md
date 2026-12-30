@@ -6,12 +6,12 @@ Built with **zero ABI / KMI breakage** — verified mathematically against all *
 
 ## Downloads
 
-Download the flashable files from the [**Releases**](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/releases/latest) page:
+Direct download links (also linked from [Releases](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/releases/latest)):
 
-- `boot-eqs-lineage24.0-20261224-ksunext-susfs.img` (96 MB) — Repacked from official LineageOS 24.0 `2026-12-24` `boot.img` (Header v4, stock ramdisk preserved byte-for-byte, matching AVB hash footer). Ready for `fastboot flash boot`.
-- `AnyKernel3-eqs-5.10.276-ksunext-susfs-v2.4.0.zip` (21 MB) — Universal `eqs` GKI v4 flashable zip (`split_boot`/`flash_boot`, swaps kernel `Image` only, preserves device ramdisk).
-- `Image` (44 MB) — Bare ARM64 kernel image.
-- `SHA256SUMS.txt` — Checksums for all artifacts.
+- [**`boot-eqs-lineage24.0-20261224-ksunext-susfs.img.zip`**](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/raw/main/releases/boot-eqs-lineage24.0-20261224-ksunext-susfs.img.zip) (21 MB zip → extracts exact 96 MB `boot-eqs-lineage24.0-20261224-ksunext-susfs.img` + `SHA256SUMS.txt`) — Repacked from official LineageOS 24.0 `2026-12-24` `boot.img` (Header v4, stock ramdisk preserved byte-for-byte, matching AVB hash footer). Unzip and `fastboot flash boot`.
+- [**`AnyKernel3-eqs-5.10.276-ksunext-susfs-v2.4.0.zip`**](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/raw/main/releases/AnyKernel3-eqs-5.10.276-ksunext-susfs-v2.4.0.zip) (21 MB) — Universal `eqs` GKI v4 flashable zip (`split_boot`/`flash_boot`, swaps kernel `Image` only, preserves device ramdisk).
+- [**`Image`**](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/raw/main/releases/Image) (44 MB) — Bare ARM64 kernel image.
+- [**`SHA256SUMS.txt`**](https://github.com/garfieldhk6085-collab/eqs-lineage24-ksunext-susfs/raw/main/SHA256SUMS.txt) — Checksums for all artifacts.
 
 ## Build Provenance
 
